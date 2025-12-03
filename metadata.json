@@ -1,0 +1,5 @@
+{
+  "name": "Gemini App Builder",
+  "description": "A visual interface to build and experiment with Google's Gemini multimodal capabilities, including Veo 3 video generation, Nano Banana image tools, and advanced reasoning.",
+  "requestFramePermissions": []
+}
